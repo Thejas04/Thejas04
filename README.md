@@ -1,47 +1,26 @@
-# Hi there, I'm Thejas Malenahalli Niranjan 👋
+# Thejas Malenahalli Niranjan
 
-![Profile Views](https://komarev.com/ghpvc/?username=Thejas04&color=brightgreen)
-![GitHub followers](https://img.shields.io/github/followers/Thejas04?style=social)
+Applied AI & Cloud Engineer based in Germany.
 
+M.Sc. Computer Science graduate with experience in:
+- AWS Cloud Infrastructure
+- Applied AI & NLP
+- Backend Development
+- Cloud Automation
+- Real-Time Systems
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Thejas04&layout=compact)
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Thejas04&show_icons=true&count_private=true)
+Currently focused on building practical AI systems and scalable cloud applications.
 
-## <img src="https://img.icons8.com/fluency/48/000000/about.png" width="30" height="30"> About Me
-👨‍💻 I'm Thejas Malenahalli Niranjan, a passionate software developer and cybersecurity engineer based in Germany. With a solid foundation in full-stack development and a keen interest in ethical hacking, I thrive on leveraging modern technologies to build innovative and secure applications. My journey in tech is driven by curiosity and a relentless pursuit of excellence. 
+## Experience
+- Humatects GmbH – Software & Cloud Engineering
+- German Aerospace Center (DLR) – Student Research Assistant
 
-🚀 Currently, I'm working part-time as a Student Research Assistant at DLR - German Aerospace Center, where I apply my technical skills and academic knowledge to advance research projects. I also contribute to cloud infrastructure development at Humatects, focusing on automating system configurations and enhancing operational efficiency.
+## Certifications
+- AWS Certified Generative AI Developer – Professional (AIP-C01) *(In Progress)*
+- AWS Cloud Solutions Architect Specialization – Coursera / AWS
 
-🎓 I am pursuing my Masters in Computer Science at the International University of Applied Science in Berlin, where I continually expand my knowledge and skills.
-
-🌐 Outside of work, I enjoy contributing to open-source projects, gaming, and staying updated with the latest trends in technology and cybersecurity.
-
-## <img src="https://img.icons8.com/fluency/48/000000/code.png" width="30" height="30"> Skills
-
-![HTML](https://img.icons8.com/color/48/000000/html-5.png)
-![CSS](https://img.icons8.com/color/48/000000/css3.png)
-![JavaScript](https://img.icons8.com/color/48/000000/javascript.png)
-![Bootstrap](https://img.icons8.com/color/48/000000/bootstrap.png)
-![AWS](https://img.icons8.com/color/48/000000/amazon-web-services.png)
-![GitHub](https://img.icons8.com/ios-glyphs/48/000000/github.png)
-![Python](https://img.icons8.com/color/48/000000/python.png)
-![Django](https://img.icons8.com/color/48/000000/django.png)
-![UI/UX](https://img.icons8.com/color/48/000000/design.png)
-![SOC](https://img.icons8.com/color/48/000000/security-configuration.png)
-![React](https://img.icons8.com/color/48/000000/react-native.png)
-![Node.js](https://img.icons8.com/color/48/000000/nodejs.png)
-![PHP](https://img.icons8.com/officel/40/000000/php-logo.png)
-![Microsoft Office](https://img.icons8.com/color/48/000000/microsoft-office-2019.png)
-![Linux](https://img.icons8.com/color/48/000000/linux.png)
-![Docker](https://img.icons8.com/color/48/000000/docker.png)
-![Gaming](https://img.icons8.com/color/48/000000/controller.png)
-![Communication](https://img.icons8.com/color/48/000000/communication.png)
-![Teamwork](https://img.icons8.com/color/48/000000/teamwork.png)
-![Firewall](https://img.icons8.com/color/48/000000/firewall.png)
-![MongoDB](https://img.icons8.com/color/48/000000/mongodb.png)
-![C#](https://img.icons8.com/color/48/000000/c-sharp-logo.png)
-
-## <img src="https://img.icons8.com/fluency/48/000000/contact-card.png" width="30" height="30"> Contact Me
-- **Email**: [emailme@thejasmn.com](mailto:emailme@thejasmn.com)
-- **LinkedIn**: [Thejas Malenahalli Niranjan](https://linkedin.com/in/thejas-malenahalli-niranjan)
+## Links
+- Portfolio: https://www.thejasmn.com
+- LinkedIn: https://linkedin.com/in/thejas-malenahalli-niranjan-6323b9247
+- Email: emailme@thejasmn.com
 
