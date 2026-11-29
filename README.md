@@ -24,6 +24,7 @@ I build and run cloud infrastructure, and I research how language models can wor
 ## Research
 
 **Neuro-Symbolic Data Integration: Orchestrating LLMs and Description Logic Reasoners via MCP**
+
 External PhD at Universität Hamburg, supervised by Prof. Dr. Ralf Möller (since November 2026).
 
 Interests: neuro-symbolic AI · reliable LLMs · AI agents and the Model Context Protocol · RAG · data integration
