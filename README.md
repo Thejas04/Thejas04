@@ -25,7 +25,7 @@ I build and run cloud infrastructure, and I research how language models can wor
 
 **Neuro-Symbolic Data Integration: Orchestrating LLMs and Description Logic Reasoners via MCP**
 
-External PhD at Universität Hamburg, supervised by Prof. Dr. Ralf Möller (since November 2026).
+External PhD at Universität Hamburg, supervised by Prof. Dr. Ralf Möller (since October 2026).
 
 Interests: neuro-symbolic AI · reliable LLMs · AI agents and the Model Context Protocol · RAG · data integration
 
@@ -34,13 +34,17 @@ Interests: neuro-symbolic AI · reliable LLMs · AI agents and the Model Context
 | Project | Description | Status |
 |---|---|---|
 | [**Manas**](https://github.com/Thejas04/manas) | My long-term, open-source personal AI project | Just started |
-| **M.Sc. thesis** | Fine-tuned language models for GDPR cookie-consent compliance | Completed |
+| **M.Sc. thesis** | Fine-tuned language models for detecting GDPR consent compliance (Art. 4(11) and 7) in legal texts | Completed |
 
 ## Experience
 
 - **Freelance Cloud & Software Engineer**, WasTechno (2021 – 2023, and since 2024)
-- **Student Researcher**, German Aerospace Center (DLR), 2024: automated-driving research
+- **Student Research Assistant**, German Aerospace Center (DLR), 2024: automated-driving research
 - **Working Student**, Humatects GmbH, 2023 – 2024: file transfer, secure file sharing and video streaming for aerospace projects
+
+## Publication
+
+Thejas M N, Anusha M N, Chandan C R, Prajwal R, Pavan Kumar V. *Non-Invasive Wearable Glucose Level Monitoring Phenomena During Covid-19 Pandemic.* JETIR 8(7), d347–d350, July 2021. [Paper](https://jetir.org/viewpaperforall.php?paper=JETIR2107433) (bachelor's student project, funded under the KSCST Student Project Programme)
 
 ## Education and achievements
 
